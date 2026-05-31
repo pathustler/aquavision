@@ -1,0 +1,4 @@
+media
+flood/models
+venv
+db.sqlite3
